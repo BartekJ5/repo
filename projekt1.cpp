@@ -2,9 +2,20 @@
 
 using namespace std;
 
+<<<<<<< HEAD
 long long silnia(int n) {
 	if(n<=1) return 1;
 	return n*silnia(n-1);
+	}
+
+bool czyPierwsza(int n) {
+	if czyPierwsza(int n) {
+		if(n<2) return false;
+		for (int i=2; i*i<=n; i++) {
+			if(n%i==0) return false;
+		}
+		return true;
+	}
 
 int main() {
     int a, b;
@@ -18,6 +29,7 @@ int main() {
         cout << "Podaj numer czynnosci, ktora chcesz wykonac" << endl;
         cout << "0. Wyjscie" << endl;
 	cout << "1. Oblicz silnie" << endl;
+	cout << "2. Sprawdz czy pierwsza" << endl;
         cin >> wyjscie;
 
 	if (wyjscie == 1) {
@@ -25,6 +37,15 @@ int main() {
 		cout<<"Podaj liczbe: ";
 		cin >> n;
 		cout <<"Silnia wynosi: "<<silnia(n) <<endl;
+	}
+
+	if (wyjscie == 2) {
+		int n;
+		cout <<"Podaj liczbe: ";
+		cin>>n;
+		if(czyPierwsza(n)) cout << "Liczba jest pierwsza" <<endl;
+		else cout << "Liczba NIE jest pierwsza" <<endl;
+	}
     } while(wyjscie != 0);
     return 0;
 }
