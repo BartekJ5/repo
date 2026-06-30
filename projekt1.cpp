@@ -22,7 +22,16 @@ int main() {
         cout << "MENU" << endl;
         cout << "Podaj numer czynnosci, ktora chcesz wykonac" << endl;
         cout << "0. Wyjscie" << endl;
+	cout << "2. Sprawdz czy pierwsza" <<endl;
         cin >> wyjscie;
+
+	if (wyjscie == 2) {
+		int n;
+		cout <<"Podaj liczbe: ";
+		cin>>n;
+		if(czyPierwsza(n)) cout << "Liczba jest pierwsza" <<endl;
+		else cout << "Liczba NIE jest pierwsza" <<endl;
+	}
     } while(wyjscie != 0);
     return 0;
 }
